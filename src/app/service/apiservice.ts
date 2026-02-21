@@ -6,7 +6,8 @@ import { inject, Injectable } from '@angular/core';
 })
 export class Apiservice {
   http = inject(HttpClient)
-   serverUrl = "http://localhost:4000"
+  //  serverUrl = "http://localhost:4000"
+    serverUrl = "https://chatappbackend-8gnp.onrender.com"
 
     //register
   registerAPI(reqBody: any) {
