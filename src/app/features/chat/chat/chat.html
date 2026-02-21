@@ -1,0 +1,33 @@
+<div class="chat-wrapper">
+
+  <div class="chat-card">
+
+    <!-- Header -->
+    <div class="chat-header">
+      🌍 Global Chat Room
+    </div>
+
+    <!-- Messages -->
+    <div class="chat-messages" #messagesContainer>
+      <div *ngFor="let msg of messages"
+           [ngClass]="{'my-message': msg.sender === currentUser,
+                       'other-message': msg.sender !== currentUser}">
+        <strong>{{ msg.sender }}</strong>
+        <p>{{ msg.message }}</p>
+      </div>
+    </div>
+
+    <!-- Input -->
+    <div class="chat-input">
+      <input
+        type="text"
+        [(ngModel)]="newMessage"
+        placeholder="Type a message..."
+        (keyup.enter)="sendMessage()"
+      />
+      <button (click)="sendMessage()">Send</button>
+    </div>
+
+  </div>
+
+</div>

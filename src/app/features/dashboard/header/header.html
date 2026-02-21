@@ -1,0 +1,36 @@
+<mat-toolbar color="primary" class="header-toolbar">
+
+  <!-- Left Side -->
+  <span class="logo">Chat Dashboard</span>
+
+  <span class="spacer"></span>
+
+  <!-- Search -->
+  <mat-form-field appearance="outline" class="search-field">
+    <mat-icon matPrefix>search</mat-icon>
+    <input matInput placeholder="Search..." [(ngModel)]="searchText">
+  </mat-form-field>
+
+  <!-- Notification -->
+  <button mat-icon-button>
+    <mat-icon>notifications</mat-icon>
+  </button>
+
+  <!-- Profile Menu -->
+  <button mat-icon-button [matMenuTriggerFor]="menu">
+    <mat-icon>account_circle</mat-icon>
+  </button>
+
+  <mat-menu #menu="matMenu">
+    
+
+    
+
+    <button mat-menu-item (click)="logout()">
+      <mat-icon>logout</mat-icon>
+      <span>Logout</span>
+    </button>
+  </mat-menu>
+
+</mat-toolbar>
+

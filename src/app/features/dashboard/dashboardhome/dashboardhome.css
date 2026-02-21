@@ -1,0 +1,27 @@
+.dashboard-home {
+  padding: 20px;
+}
+
+.welcome {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  text-align: center;
+}
+
+.number {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10px;
+}

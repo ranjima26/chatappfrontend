@@ -1,0 +1,31 @@
+.sidebar {
+  height: 100%;
+  padding-top: 10px;
+}
+
+.sidebar-header {
+  text-align: center;
+  padding: 15px 0;
+  font-weight: 600;
+  font-size: 18px;
+  color: white;
+}
+
+mat-icon {
+  margin-right: 10px;
+  color: #cbd5e1;
+}
+
+a.mat-list-item {
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+a.mat-list-item:hover {
+  background-color: #334155;
+}
+
+.active {
+  background-color: #475569 !important;
+  border-left: 4px solid #3b82f6;
+}

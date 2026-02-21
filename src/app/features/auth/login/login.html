@@ -1,0 +1,59 @@
+<div class="register-container">
+  <mat-card class="register-card">
+
+    <h2 class="title">Login</h2>
+
+    <form [formGroup]="LoginForm" (ngSubmit)="onSubmit()">
+
+     
+      <!-- <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Username</mat-label>
+        <mat-icon matPrefix>person</mat-icon>
+        <input matInput formControlName="username" />
+        <mat-error *ngIf="registerForm.get('username')?.hasError('required')">
+          Username is required
+        </mat-error>
+      </mat-form-field> -->
+
+      
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Email</mat-label>
+        <mat-icon matPrefix>email</mat-icon>
+        <input matInput type="email" formControlName="email" />
+        <mat-error *ngIf="LoginForm.get('email')?.hasError('required')">
+          Email is required
+        </mat-error>
+      </mat-form-field>
+
+      
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Password</mat-label>
+        <mat-icon matPrefix>lock</mat-icon>
+        <input
+          matInput
+          [type]="hidePassword ? 'password' : 'text'"
+          formControlName="password"
+        />
+        <button mat-icon-button matSuffix type="button"
+          (click)="hidePassword = !hidePassword">
+          <mat-icon>
+            {{ hidePassword ? 'visibility_off' : 'visibility' }}
+          </mat-icon>
+        </button>
+      </mat-form-field>
+
+      
+      <button
+        mat-raised-button
+        color="primary"
+        class="full-width"
+        type="submit"
+        [disabled]="LoginForm.invalid">
+        Login
+      </button>
+      <p>Not a User? please <a routerLink="/auth/register">register</a></p>
+
+    </form>
+
+  </mat-card>
+</div>
